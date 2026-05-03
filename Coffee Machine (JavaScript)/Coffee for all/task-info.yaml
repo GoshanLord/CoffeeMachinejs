@@ -1,0 +1,14 @@
+type: remote_edu
+files:
+  - name: main.js
+    visible: true
+    learner_created: false
+  - name: tests.py
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/220/stages/1103/implement#comment
+status: Solved
+feedback:
+  message: <html>Correct solution</html>
+  time: "Sat, 02 May 2026 22:15:16 UTC"
+record: -1
